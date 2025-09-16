@@ -1,0 +1,66 @@
+TEMPERATURE DISTRIBUTIONS ANALYSIS REPORT
+============================================================
+
+Analysis Date: 2025-09-15 16:21:42
+
+DISTRIBUTION STATISTICS
+------------------------------
+
+Gaia T_eff:
+  Count: 1,244,806
+  Mean: 5464.6 K
+  Median: 5025.3 K
+  Std Dev: 1713.9 K
+  Range: 2888 - 38456 K
+  IQR: 1361.8 K
+
+Gaia T_eff (SandF subset):
+  Count: 1,235,878
+  Mean: 5456.7 K
+  Median: 5024.1 K
+  Std Dev: 1695.0 K
+  Range: 2888 - 38456 K
+  IQR: 1354.5 K
+
+Gaia T_eff (SFD subset):
+  Count: 1,235,071
+  Mean: 5455.5 K
+  Median: 5023.6 K
+  Std Dev: 1693.3 K
+  Range: 2888 - 38456 K
+  IQR: 1353.5 K
+
+Calculated (SandF):
+  Count: 1,235,878
+  Mean: 6654.7 K
+  Median: 5440.0 K
+  Std Dev: 4255.9 K
+  Range: 2500 - 49966 K
+  IQR: 2237.0 K
+
+Calculated (SFD):
+  Count: 1,235,071
+  Mean: 7224.9 K
+  Median: 5576.0 K
+  Std Dev: 5484.2 K
+  Range: 2500 - 49999 K
+  IQR: 2504.0 K
+
+STATISTICAL TESTS
+--------------------
+Kolmogorov-Smirnov Test (distribution similarity):
+  Gaia vs SandF: KS = 0.1528, p = 0.00e+00
+  Gaia vs SFD:   KS = 0.1897, p = 0.00e+00
+
+Mann-Whitney U Test (median comparison):
+  Gaia vs SandF: U = 658302146562, p = 0.00e+00
+  Gaia vs SFD:   U = 621726571055, p = 0.00e+00
+
+INTERPRETATION
+---------------
+Mean temperature differences:
+  SandF vs Gaia: +1198 K
+  SFD vs Gaia:   +1769 K
+
+• Gaia and SandF distributions are significantly different (p < 0.05)
+• Gaia and SFD distributions are significantly different (p < 0.05)

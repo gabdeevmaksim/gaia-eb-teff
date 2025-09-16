@@ -1,0 +1,64 @@
+COLTE TEMPERATURE RELIABILITY ANALYSIS REPORT
+======================================================================
+
+Analysis Date: 2025-09-15 16:53:52
+
+IMPORTANT: COLTE polynomial coefficients are only valid for T_eff ≤ 8000K
+Results above 8000K represent unreliable extrapolations beyond calibration range.
+
+RELIABILITY ANALYSIS BY E(B-V) VARIANT
+--------------------------------------------------
+
+SandF E(B-V):
+  Total objects with temperatures: 2,092,290
+  Reliable (≤8000K): 1,739,374 (83.13%)
+  Unreliable (>8000K): 352,916 (16.87%)
+  Very high (>20000K): 66,585
+  Extremely high (>50000K): 15,800
+  Temperature range: 1599 - 434528 K
+  Median temperature: 5302 K
+
+SFD E(B-V):
+  Total objects with temperatures: 2,092,290
+  Reliable (≤8000K): 1,682,771 (80.43%)
+  Unreliable (>8000K): 409,519 (19.57%)
+  Very high (>20000K): 132,563
+  Extremely high (>50000K): 17,268
+  Temperature range: 1608 - 625280 K
+  Median temperature: 5449 K
+
+Mean SandF E(B-V):
+  Total objects with temperatures: 2,092,290
+  Reliable (≤8000K): 1,738,633 (83.10%)
+  Unreliable (>8000K): 353,657 (16.90%)
+  Very high (>20000K): 70,105
+  Extremely high (>50000K): 15,990
+  Temperature range: 1599 - 429510 K
+  Median temperature: 5303 K
+
+Mean SFD E(B-V):
+  Total objects with temperatures: 2,092,290
+  Reliable (≤8000K): 1,682,210 (80.40%)
+  Unreliable (>8000K): 410,080 (19.60%)
+  Very high (>20000K): 136,209
+  Extremely high (>50000K): 17,365
+  Temperature range: 1607 - 617837 K
+  Median temperature: 5450 K
+
+SUMMARY AND RECOMMENDATIONS
+------------------------------
+Overall reliability: 81.8% of calculated temperatures are ≤8000K
+
+RECOMMENDATIONS:
+1. Flag all temperatures >8000K as 'unreliable extrapolations'
+2. Use only temperatures ≤8000K for scientific analysis
+3. Consider alternative temperature estimation methods for hot stars
+4. Report reliability statistics alongside temperature results
+5. Investigate sources of extreme outliers (>50000K) for data quality issues
+
+TECHNICAL NOTE:
+The COLTE algorithm uses polynomial fits calibrated on stellar libraries.
+Extrapolation beyond 8000K produces increasingly unreliable results due to:
+- Polynomial divergence at extreme color indices
+- Lack of calibration data for very hot stars
+- Non-linear stellar physics effects not captured in polynomial fits

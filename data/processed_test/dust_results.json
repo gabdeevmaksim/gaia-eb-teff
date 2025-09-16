@@ -1,0 +1,52 @@
+{
+  "0": {
+    "ra": 46.43063519693125,
+    "dec": 4.898250966371685,
+    "ebv_stats": {
+      "ebv_sandf": 0.1798,
+      "ebv_sfd": 0.209,
+      "mean_ebv_sandf": 0.1766,
+      "mean_ebv_sfd": 0.2054
+    }
+  },
+  "1": {
+    "ra": 49.90743441939243,
+    "dec": 4.898250966371685,
+    "ebv_stats": {
+      "ebv_sandf": 0.1634,
+      "ebv_sfd": 0.19,
+      "mean_ebv_sandf": 0.1606,
+      "mean_ebv_sfd": 0.1867
+    }
+  },
+  "2": {
+    "ra": 53.384233641853605,
+    "dec": 4.898250966371685,
+    "ebv_stats": {
+      "ebv_sandf": 0.1612,
+      "ebv_sfd": 0.1875,
+      "mean_ebv_sandf": 0.1651,
+      "mean_ebv_sfd": 0.192
+    }
+  },
+  "3": {
+    "ra": 48.16903480816184,
+    "dec": 8.36235258150944,
+    "ebv_stats": {
+      "ebv_sandf": 0.3776,
+      "ebv_sfd": 0.4391,
+      "mean_ebv_sandf": 0.3955,
+      "mean_ebv_sfd": 0.4598
+    }
+  },
+  "4": {
+    "ra": 51.645834030623014,
+    "dec": 8.36235258150944,
+    "ebv_stats": {
+      "ebv_sandf": 0.1715,
+      "ebv_sfd": 0.1994,
+      "mean_ebv_sandf": 0.1723,
+      "mean_ebv_sfd": 0.2004
+    }
+  }
+}
