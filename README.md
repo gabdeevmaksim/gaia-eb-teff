@@ -209,10 +209,12 @@ python scripts/temperature_calculation/plot_temperature_distributions.py
 
 ### Temperature Calculation (COLTE Algorithm)
 
-The COLTE algorithm calculates stellar effective temperatures using:
+The COLTE (Color-Temperature) algorithm calculates stellar effective temperatures using:
 - **Input:** Gaia BP-RP colors, E(B-V) values, stellar parameters (logg, [Fe/H])
 - **Method:** Color-temperature relations with extinction correction
 - **Output:** 4 temperature estimates per object using different E(B-V) values
+
+**Note:** The original COLTE algorithm implementation (`scripts/temperature_calculation/colte.py`) is based on the work from https://github.com/casaluca/colte. This project includes both the original implementation and an optimized version (`colte_new.py`) with enhanced multiprocessing support.
 
 #### Processing Features:
 - **Multiprocessing:** Configurable CPU core usage (recommended: 75% of available cores)
