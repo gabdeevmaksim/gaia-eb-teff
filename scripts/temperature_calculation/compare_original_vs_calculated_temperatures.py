@@ -43,7 +43,7 @@ def load_data_for_comparison() -> pl.DataFrame:
 
     load_time = time.time() - start_time
     print(f"Objects with both original and calculated temperatures: {len(comparison_df):,}")
-    print(f"Data loading completed in {load_time:.2f} seconds\\n")
+    print(f"Data loading completed in {load_time:.2f} seconds\n")
 
     return comparison_df
 
@@ -96,7 +96,7 @@ def create_comparison_plot(comparison_df: pl.DataFrame, output_dir: str = "data/
     print(f"  Calculated (SFD): {np.min(t_sfd):.0f} - {np.max(t_sfd):.0f} K")
 
     # Fit linear relationships
-    print("\\nCalculating linear fits...")
+    print("\nCalculating linear fits...")
 
     # Remove any invalid values
     valid_sandf = np.isfinite(teff_gaia) & np.isfinite(t_sandf)
@@ -207,7 +207,7 @@ def create_comparison_plot(comparison_df: pl.DataFrame, output_dir: str = "data/
     # Save the plot
     output_path = Path(output_dir) / "temperature_comparison_original_vs_calculated.png"
     plt.savefig(output_path, dpi=300, bbox_inches='tight', facecolor='white')
-    print(f"\\nPlot saved to: {output_path}")
+    print(f"\nPlot saved to: {output_path}")
 
     # Also save as PDF
     output_path_pdf = Path(output_dir) / "temperature_comparison_original_vs_calculated.pdf"
@@ -223,52 +223,52 @@ def create_summary_report(stats_sandf: dict, stats_sfd: dict, n_objects: int, ou
     report_path = Path(output_dir) / "temperature_comparison_report.txt"
 
     with open(report_path, 'w') as f:
-        f.write("TEMPERATURE COMPARISON REPORT\\n")
-        f.write("="*50 + "\\n\\n")
-        f.write(f"Analysis Date: {time.strftime('%Y-%m-%d %H:%M:%S')}\\n")
-        f.write(f"Number of objects with both original and calculated temperatures: {n_objects:,}\\n\\n")
+        f.write("TEMPERATURE COMPARISON REPORT\n")
+        f.write("="*50 + "\n\n")
+        f.write(f"Analysis Date: {time.strftime('%Y-%m-%d %H:%M:%S')}\n")
+        f.write(f"Number of objects with both original and calculated temperatures: {n_objects:,}\n\n")
 
-        f.write("COMPARISON: Original Gaia T_eff vs Calculated COLTE T_eff\\n")
-        f.write("-"*50 + "\\n\\n")
+        f.write("COMPARISON: Original Gaia T_eff vs Calculated COLTE T_eff\n")
+        f.write("-"*50 + "\n\n")
 
-        f.write("SandF E(B-V) Results:\\n")
-        f.write(f"  Linear fit: T_calc = {stats_sandf['slope']:.4f} * T_orig + {stats_sandf['intercept']:.2f}\\n")
-        f.write(f"  Correlation coefficient (r): {stats_sandf['correlation']:.4f}\\n")
-        f.write(f"  R-squared: {stats_sandf['r_squared']:.4f}\\n")
-        f.write(f"  RMS residual: {stats_sandf['rms']:.2f} K\\n")
-        f.write(f"  Standard deviation of residuals: {stats_sandf['std_residuals']:.2f} K\\n")
-        f.write(f"  P-value: {stats_sandf['p_value']:.2e}\\n\\n")
+        f.write("SandF E(B-V) Results:\n")
+        f.write(f"  Linear fit: T_calc = {stats_sandf['slope']:.4f} * T_orig + {stats_sandf['intercept']:.2f}\n")
+        f.write(f"  Correlation coefficient (r): {stats_sandf['correlation']:.4f}\n")
+        f.write(f"  R-squared: {stats_sandf['r_squared']:.4f}\n")
+        f.write(f"  RMS residual: {stats_sandf['rms']:.2f} K\n")
+        f.write(f"  Standard deviation of residuals: {stats_sandf['std_residuals']:.2f} K\n")
+        f.write(f"  P-value: {stats_sandf['p_value']:.2e}\n\n")
 
-        f.write("SFD E(B-V) Results:\\n")
-        f.write(f"  Linear fit: T_calc = {stats_sfd['slope']:.4f} * T_orig + {stats_sfd['intercept']:.2f}\\n")
-        f.write(f"  Correlation coefficient (r): {stats_sfd['correlation']:.4f}\\n")
-        f.write(f"  R-squared: {stats_sfd['r_squared']:.4f}\\n")
-        f.write(f"  RMS residual: {stats_sfd['rms']:.2f} K\\n")
-        f.write(f"  Standard deviation of residuals: {stats_sfd['std_residuals']:.2f} K\\n")
-        f.write(f"  P-value: {stats_sfd['p_value']:.2e}\\n\\n")
+        f.write("SFD E(B-V) Results:\n")
+        f.write(f"  Linear fit: T_calc = {stats_sfd['slope']:.4f} * T_orig + {stats_sfd['intercept']:.2f}\n")
+        f.write(f"  Correlation coefficient (r): {stats_sfd['correlation']:.4f}\n")
+        f.write(f"  R-squared: {stats_sfd['r_squared']:.4f}\n")
+        f.write(f"  RMS residual: {stats_sfd['rms']:.2f} K\n")
+        f.write(f"  Standard deviation of residuals: {stats_sfd['std_residuals']:.2f} K\n")
+        f.write(f"  P-value: {stats_sfd['p_value']:.2e}\n\n")
 
-        f.write("INTERPRETATION:\\n")
-        f.write("-"*15 + "\\n")
+        f.write("INTERPRETATION:\n")
+        f.write("-"*15 + "\n")
         if stats_sandf['r_squared'] > 0.9:
-            f.write("• Excellent correlation between original and calculated temperatures\\n")
+            f.write("• Excellent correlation between original and calculated temperatures\n")
         elif stats_sandf['r_squared'] > 0.8:
-            f.write("• Good correlation between original and calculated temperatures\\n")
+            f.write("• Good correlation between original and calculated temperatures\n")
         elif stats_sandf['r_squared'] > 0.6:
-            f.write("• Moderate correlation between original and calculated temperatures\\n")
+            f.write("• Moderate correlation between original and calculated temperatures\n")
         else:
-            f.write("• Weak correlation between original and calculated temperatures\\n")
+            f.write("• Weak correlation between original and calculated temperatures\n")
 
         if abs(stats_sandf['slope'] - 1.0) < 0.1:
-            f.write("• Slope close to 1:1, indicating good agreement in temperature scale\\n")
+            f.write("• Slope close to 1:1, indicating good agreement in temperature scale\n")
         else:
-            f.write(f"• Slope deviates from 1:1 by {abs(stats_sandf['slope'] - 1.0):.2f}, indicating systematic offset\\n")
+            f.write(f"• Slope deviates from 1:1 by {abs(stats_sandf['slope'] - 1.0):.2f}, indicating systematic offset\n")
 
-        f.write(f"• Typical temperature uncertainty: ~{stats_sandf['std_residuals']:.0f} K\\n")
+        f.write(f"• Typical temperature uncertainty: ~{stats_sandf['std_residuals']:.0f} K\n")
 
         if stats_sandf['r_squared'] > stats_sfd['r_squared']:
-            f.write("• SandF E(B-V) shows better correlation than SFD\\n")
+            f.write("• SandF E(B-V) shows better correlation than SFD\n")
         else:
-            f.write("• SFD E(B-V) shows better correlation than SandF\\n")
+            f.write("• SFD E(B-V) shows better correlation than SandF\n")
 
     print(f"Summary report saved to: {report_path}")
 
@@ -292,7 +292,7 @@ def main():
     create_summary_report(stats_sandf, stats_sfd, len(comparison_df))
 
     # Print summary to console
-    print("\\n" + "="*60)
+    print("\n" + "="*60)
     print("SUMMARY STATISTICS")
     print("="*60)
     print(f"Objects analyzed: {len(comparison_df):,}")

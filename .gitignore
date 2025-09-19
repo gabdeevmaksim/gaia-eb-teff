@@ -165,6 +165,16 @@ data/processed/*.pkl
 data/processed/*.h5
 data/processed/*.parquet
 
+# Specific large data tables
+data/processed/merged_table.csv
+data/processed/temperature_results_t_bprp.csv
+data/processed/ebv_results.csv
+
+# Keep analysis outputs but ignore large intermediate files
+!data/processed/*_report.txt
+!data/processed/*.png
+!data/processed/*.pdf
+
 # Log files
 logs/
 

@@ -286,6 +286,40 @@ python tests/test_single_object_debug.py
 ### Log Files
 - `logs/` - Automatic logging with timestamps for all processing runs
 
+## 💾 Data Availability
+
+**Note:** Large data files are excluded from the repository to keep it lightweight and fast to clone.
+
+### Excluded Files (gitignored)
+The following large data files are not included in the repository:
+- `data/colours_of_eb_stars-result.ecsv` (~243MB) - Original Gaia eclipsing binary catalog
+- `data/processed/merged_table.csv` (~444MB) - Merged E(B-V) + Gaia data
+- `data/processed/temperature_results_t_bprp.csv` (~148MB) - Final temperature calculation results
+- `data/processed/ebv_results.csv` (~156MB) - E(B-V) processing results
+
+### Data Generation
+All data files can be regenerated using the provided scripts:
+
+1. **Download the original Gaia catalog** and place it in `data/colours_of_eb_stars-result.ecsv`
+2. **Run the E(B-V) processing pipeline** to generate `ebv_results.csv` and `merged_table.csv`
+3. **Run the temperature calculation pipeline** to generate `temperature_results_t_bprp.csv`
+
+### Requesting Processed Data
+If you need access to the processed data files without running the full pipeline:
+
+**📧 Open an issue** in this repository requesting specific data files. Include:
+- Which files you need
+- Intended use case
+- Preferred delivery method
+
+**Available for sharing:**
+- Processed temperature results
+- E(B-V) calculation results
+- Analysis reports and plots (already included in repository)
+- Intermediate processing files
+
+The complete pipeline takes ~2-4 hours to run on a modern multi-core system, so generating your own data is often faster than requesting it.
+
 ## 🔧 Development
 
 ### Code Structure

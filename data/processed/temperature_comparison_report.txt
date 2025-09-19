@@ -1,1 +1,31 @@
-TEMPERATURE COMPARISON REPORT\n==================================================\n\nAnalysis Date: 2025-09-15 15:19:30\nNumber of objects with both original and calculated temperatures: 1,244,806\n\nCOMPARISON: Original Gaia T_eff vs Calculated COLTE T_eff\n--------------------------------------------------\n\nSandF E(B-V) Results:\n  Linear fit: T_calc = 1.1914 * T_orig + 1363.19\n  Correlation coefficient (r): 0.1205\n  R-squared: 0.0145\n  RMS residual: 16821.70 K\n  Standard deviation of residuals: 16821.70 K\n  P-value: 0.00e+00\n\nSFD E(B-V) Results:\n  Linear fit: T_calc = 1.4917 * T_orig + 866.50\n  Correlation coefficient (r): 0.1052\n  R-squared: 0.0111\n  RMS residual: 24172.49 K\n  Standard deviation of residuals: 24172.49 K\n  P-value: 0.00e+00\n\nINTERPRETATION:\n---------------\n• Weak correlation between original and calculated temperatures\n• Slope deviates from 1:1 by 0.19, indicating systematic offset\n• Typical temperature uncertainty: ~16822 K\n• SandF E(B-V) shows better correlation than SFD\n
+TEMPERATURE COMPARISON REPORT
+==================================================
+
+Analysis Date: 2025-09-19 10:02:07
+Number of objects with both original and calculated temperatures: 1,244,806
+
+COMPARISON: Original Gaia T_eff vs Calculated COLTE T_eff
+--------------------------------------------------
+
+SandF E(B-V) Results:
+  Linear fit: T_calc = 1.1914 * T_orig + 1363.19
+  Correlation coefficient (r): 0.1205
+  R-squared: 0.0145
+  RMS residual: 16821.70 K
+  Standard deviation of residuals: 16821.70 K
+  P-value: 0.00e+00
+
+SFD E(B-V) Results:
+  Linear fit: T_calc = 1.4917 * T_orig + 866.50
+  Correlation coefficient (r): 0.1052
+  R-squared: 0.0111
+  RMS residual: 24172.49 K
+  Standard deviation of residuals: 24172.49 K
+  P-value: 0.00e+00
+
+INTERPRETATION:
+---------------
+• Weak correlation between original and calculated temperatures
+• Slope deviates from 1:1 by 0.19, indicating systematic offset
+• Typical temperature uncertainty: ~16822 K
+• SandF E(B-V) shows better correlation than SFD
